@@ -2,3 +2,5 @@
 # tool output and local notes (27 Nov 2026)
 *.txt
 .DS_Store
+__pycache__/
+*.log
